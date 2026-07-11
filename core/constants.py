@@ -1,0 +1,7 @@
+PLASMA_URL = "https://hydrogenorgplasmavsconventionalhydrogensimulatorv2-53vqgkmhhe9.streamlit.app/"
+SITE_URL = "https://hydrogenorg.ch/en/"
+CONTACT_URL = "https://hydrogenorg.ch/en/contact/"
+JOIN_URL = "https://hydrogenorg.ch/en/join/"
+PARTNERS_URL = "https://hydrogenorg.ch/en/for-partners-funders/"
+SIMULATION_URL = "https://hydrogenorg.ch/en/open-simulation-infrastructure/"
+PLASMA_DESALINATION_URL = "https://hydrogenorg.ch/en/plasma-desalination-systems/"
